@@ -21,6 +21,8 @@ h1{font-size:2rem;line-height:1.15;margin:0}
 h2{font-size:1.4rem;line-height:1.25;margin:0 0 .75rem}h3{font-size:1.05rem;margin:1.5rem 0 .25rem}
 p{margin:0 0 .75rem}section{border-top:1px solid var(--line);margin-top:2rem;padding-top:1.75rem}
 .soft,h3+p{color:var(--soft)}
+ol{margin:.25rem 0 .75rem;padding-left:1.4rem}li{margin:0 0 .4rem}
+video{display:block;max-width:100%;margin:1rem auto;border:1px solid var(--line);border-radius:28px;background:#f2f2f7}
 </style>
 </head>
 <body>
@@ -33,6 +35,36 @@ p{margin:0 0 .75rem}section{border-top:1px solid var(--line);margin-top:2rem;pad
 </nav>
 <header><img src="icon.png" alt=""><h1>DepthCraft</h1></header>
 <p>Skanuj pokoje, przedmioty i plany iPhone'em. Wszystkie funkcje są bezpłatne, bez reklam i bez konta.</p>
+<section id="guide">
+<h2>Jak to działa</h2>
+<h3>Skanowanie pokoju</h3>
+<ol>
+<li>Stuknij „Nowy skan”, wybierz „Pokój” i powoli przejdź się po pokoju. Pokaż każde miejsce z więcej niż jednej strony.</li>
+<li>Czegoś brakuje? Otwórz skan, stuknij ⋯ i wybierz „Dodaj przejście”.</li>
+<li>„Przetwórz…” w tym samym menu zamyka małe dziury, wygładza ściany i dodaje teksturę ze zdjęć.</li>
+</ol>
+<h3>Skanowanie małej części w trybie Obrotowy</h3>
+<ol>
+<li>Wydrukuj arkusz: „Ustawienia” → „Arkusz obrotowy”. Drukuj w skali 100 %, zmierz kwadrat w kole i wpisz jego wymiary w „Rozmiar arkusza”.</li>
+<li>Postaw część w kole, w jasnym i równomiernym świetle. Stuknij „Nowy skan”, wybierz „Obiekt” i „Obrotowy”, stuknij „Rozpocznij skan” i powoli obracaj arkusz, około 30 sekund na obrót. Zdjęcia robią się same.</li>
+<li>Zrób drugi obrót z iPhone'em trzymanym wyżej i jeszcze jeden z trzymanym niżej. „Punkty” pokazuje, co jest już zeskanowane, a „Ostrość”, co jest nieostre.</li>
+<li>Zakończ skan i utwórz model. Arkusz zostanie usunięty, a część będzie miała rzeczywisty rozmiar.</li>
+</ol>
+<h3>Łączenie dwóch skanów</h3>
+<ol>
+<li>Pokoje: na obu skanach musi być widać część tego samego miejsca, na przykład otwarte drzwi między pokojami. Części: zeskanuj część raz stojącą i raz położoną na innym boku.</li>
+<li>Otwórz jeden skan, stuknij ⋯, potem „Połącz z innym skanem…” i wybierz drugi.</li>
+<li>Stuknij te same 3 miejsca na obu skanach, na przykład narożniki daleko od siebie. Następnie stuknij „Dopasuj”.</li>
+<li>Obróć model: tam, gdzie oba skany pokazują to samo miejsce, oba kolory powinny się pokrywać. Potem stuknij „Połącz”. Powstanie nowy skan, a oba oryginały pozostaną bez zmian.</li>
+<li>W przypadku pokoi użyj potem „Przetwórz…” na nowym skanie. Otrzyma on jedną teksturę ze wszystkich zdjęć.</li>
+</ol>
+<video controls muted playsinline preload="none" width="270" height="585" poster="combine-pl.jpg" src="combine-pl.mp4" aria-label="Łączenie dwóch skanów"></video>
+<h3>Wypróbuj bez skanowania</h3>
+<ol>
+<li>„Ustawienia” → „Dodaj przykłady” dodaje wymyślone skany: pokój i przedmiot do mierzenia i eksportowania oraz dwa pokoje do połączenia.</li>
+<li>Łączenie: otwórz „Połącz 1: Salon” i połącz go z „Połącz 2: Gabinet”. Stuknij rogi framugi drzwi między pokojami i róg dywanu w salonie.</li>
+</ol>
+</section>
 <section id="help">
 <h2>Pomoc i kontakt</h2>
 <p>Pytania, problemy lub pomysły? Napisz na adres <a href="mailto:depthcraftapp@gmail.com">depthcraftapp@gmail.com</a>.</p>
@@ -58,7 +90,7 @@ p{margin:0 0 .75rem}section{border-top:1px solid var(--line);margin-top:2rem;pad
 <p>Usunięcie skanu usuwa jego pliki z DepthCraft. Kopie utworzone do udostępniania są usuwane przy następnym uruchomieniu aplikacji. Usunięcie aplikacji usuwa wszystko. Nie dotyczy to udostępnionych plików ani kopii zapasowych.</p>
 <h3>Raporty o awariach</h3>
 <p>DepthCraft nie ma własnych raportów o awariach. Jeśli w ustawieniach urządzenia zezwolono na udostępnianie danych twórcom aplikacji, Apple może przekazywać anonimowe raporty o awariach i użyciu.</p>
-<p class="soft">Ostatnia zmiana: 25 grudnia 2026</p>
+<p class="soft">Ostatnia zmiana: 27 grudnia 2026</p>
 </section>
 <section id="imprint">
 <h2>Odpowiedzialny za aplikację i stronę</h2>

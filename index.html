@@ -21,6 +21,8 @@ h1{font-size:2rem;line-height:1.15;margin:0}
 h2{font-size:1.4rem;line-height:1.25;margin:0 0 .75rem}h3{font-size:1.05rem;margin:1.5rem 0 .25rem}
 p{margin:0 0 .75rem}section{border-top:1px solid var(--line);margin-top:2rem;padding-top:1.75rem}
 .soft,h3+p{color:var(--soft)}
+ol{margin:.25rem 0 .75rem;padding-left:1.4rem}li{margin:0 0 .4rem}
+video{display:block;max-width:100%;margin:1rem auto;border:1px solid var(--line);border-radius:28px;background:#f2f2f7}
 </style>
 </head>
 <body>
@@ -33,6 +35,36 @@ p{margin:0 0 .75rem}section{border-top:1px solid var(--line);margin-top:2rem;pad
 </nav>
 <header><img src="icon.png" alt=""><h1>DepthCraft</h1></header>
 <p>Scan rooms, objects and plans with your iPhone. Every feature is free, with no ads and no account.</p>
+<section id="guide">
+<h2>How it works</h2>
+<h3>Scan a room</h3>
+<ol>
+<li>Tap New Scan, choose Room and walk slowly through the room. Look at every place from more than one side.</li>
+<li>Something is missing? Open the scan, tap ⋯ and choose Add Scan Pass.</li>
+<li>Process… in the same menu closes small holes, smooths walls and adds the photo texture.</li>
+</ol>
+<h3>Scan a small part with Turntable</h3>
+<ol>
+<li>Print the sheet: Settings → Turntable Sheet. Print it at 100 %, measure the square in the circle and enter its size under Page Size.</li>
+<li>Put the part in the circle, in bright and even light. Tap New Scan, choose Object and Turntable, tap Start Scan and turn the sheet slowly, about 30 seconds per turn. The photos are taken by themselves.</li>
+<li>Add a second ring with the phone held higher and one held lower. Points shows what has been captured, Focus shows what is out of focus.</li>
+<li>Tap Finish and build the model. The sheet is removed, and the part has its real size.</li>
+</ol>
+<h3>Combine two scans</h3>
+<ol>
+<li>Rooms: both scans must show part of the same place, for example the open door between two rooms. Parts: scan the part once standing and once lying on another side.</li>
+<li>Open one scan, tap ⋯, then Combine with Another Scan…, and choose the second one.</li>
+<li>Tap the same 3 spots on both scans, for example corners that are far apart. Then tap Align.</li>
+<li>Turn the model: where both scans show the same place, both colours should lie on each other. Then tap Combine. You get a new scan, and both originals stay as they are.</li>
+<li>For rooms, run Process… on the new scan. It gets one texture from all photos.</li>
+</ol>
+<video controls muted playsinline preload="none" width="270" height="585" poster="combine-en.jpg" src="combine-en.mp4" aria-label="Combine two scans"></video>
+<h3>Try it without scanning</h3>
+<ol>
+<li>Settings → Add Samples adds invented scans: a room and an object for measuring and exporting, and two rooms for combining.</li>
+<li>Combining: open “Combine 1: Living Room” and combine it with “Combine 2: Study”. Tap the corners of the door frame between the rooms and a corner of the living room rug.</li>
+</ol>
+</section>
 <section id="help">
 <h2>Help and contact</h2>
 <p>Questions, problems or ideas? Write to <a href="mailto:depthcraftapp@gmail.com">depthcraftapp@gmail.com</a>.</p>
@@ -58,7 +90,7 @@ p{margin:0 0 .75rem}section{border-top:1px solid var(--line);margin-top:2rem;pad
 <p>Deleting a scan removes its files from DepthCraft. Copies made for sharing are removed the next time the app starts. Deleting the app removes everything. Files you have shared and backups are not affected.</p>
 <h3>Crash reports</h3>
 <p>DepthCraft has no crash reporting of its own. If you have allowed sharing with app developers in the settings of your device, Apple may pass on anonymous crash and usage reports.</p>
-<p class="soft">Last changed: 25 December 2026</p>
+<p class="soft">Last changed: 27 December 2026</p>
 </section>
 <section id="imprint">
 <h2>Responsible for this app and page</h2>
